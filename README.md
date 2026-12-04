@@ -4,6 +4,8 @@ Discover a Salesforce org's data model and fill it with realistic, relationship-
 
 Built for sandboxes and Developer Edition orgs: point it at your org, pick your objects, and it generates business-realistic records that respect your org's actual metadata — picklist dependencies, field constraints, and even your validation rules.
 
+Project page and write-up: [geekconsulting.au/projects/salesforce-data-seeder](https://geekconsulting.au/projects/salesforce-data-seeder/), including [how it reads validation rules](https://geekconsulting.au/writing/salesforce-org-argues-back/).
+
 ## Highlights
 
 - **Guided 7-step wizard** — Connect → Discover → Select → Configure → Preview → Execute → Results, with live progress over WebSocket and a results dashboard (charts, error analysis, ZIP log export)
